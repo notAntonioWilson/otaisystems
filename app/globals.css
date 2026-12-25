@@ -193,3 +193,14 @@
     opacity: 1;
     transform: translateY(0);
   }
+
+/* Backend Systems: animated review and reactivation flow */
+@keyframes bs-step { 0%, 100% { border-color: rgba(255,255,255,0.08); background: rgba(255,255,255,0.02); } 8%, 22% { border-color: rgba(139,92,246,0.6); background: rgba(139,92,246,0.10); } 30% { border-color: rgba(255,255,255,0.08); background: rgba(255,255,255,0.02); } }
+@keyframes bs-dot { 0%, 100% { background: rgb(32,24,52); color: rgb(167,139,250); box-shadow: none; } 8%, 22% { background: rgb(139,92,246); color: #fff; box-shadow: 0 0 18px rgba(139,92,246,0.7); } 30% { background: rgb(32,24,52); color: rgb(167,139,250); box-shadow: none; } }
+@keyframes bs-flow { 0% { top: 0%; opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { top: 100%; opacity: 0; } }
+@keyframes bs-star { 0%, 60% { opacity: 0.2; transform: scale(0.8); } 70%, 95% { opacity: 1; transform: scale(1); } 100% { opacity: 0.2; transform: scale(0.8); } }
+.bs-step { animation: bs-step 8s ease-in-out infinite; }
+.bs-dot { animation: bs-dot 8s ease-in-out infinite; }
+.bs-flow { animation: bs-flow 8s linear infinite; }
+.bs-star { animation: bs-star 8s ease-out infinite; }
+@media (prefers-reduced-motion: reduce) { .bs-step, .bs-dot, .bs-flow, .bs-star { animation: none; } }

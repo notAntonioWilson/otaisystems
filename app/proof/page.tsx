@@ -88,7 +88,7 @@ export default function ProofPage() {
         <div className="container mx-auto">
           <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="glass-card rounded-xl p-5 text-center mx-auto border border-primary/20">
             <p className="text-sm text-muted-foreground leading-[1.7]">
-              <span className="text-primary font-semibold">Full n8n automations and live workflow demos</span> are shown in our YouTube demo videos on the <Link href="/#demos" className="text-primary hover:text-primary/80 underline underline-offset-4">homepage</Link> and <Link href="/automations" className="text-primary hover:text-primary/80 underline underline-offset-4">automations page</Link>.
+              <span className="text-primary font-semibold">Full n8n automations and live workflow demos</span> are shown in our YouTube demo videos on the <Link href="/#demos" className="text-primary hover:text-primary/80 underline underline-offset-4">homepage</Link> and <Link href="/services/backend-systems" className="text-primary hover:text-primary/80 underline underline-offset-4">backend systems page</Link>.
             </p>
           </motion.div>
         </div>
