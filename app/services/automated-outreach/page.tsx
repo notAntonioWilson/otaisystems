@@ -14,7 +14,7 @@ import {
   BarChart3,
 } from 'lucide-react';
 import { CalWidget } from '@/components/cal-widget';
-import { Eyebrow, CtaRow, ShotFrame } from '@/components/service-ui';
+import { Eyebrow, CtaRow, ShotFrame, BestFor } from '@/components/service-ui';
 
 const SITE_URL = 'https://www.otaisystems.com';
 
@@ -195,7 +195,34 @@ export default function AutomatedOutreachPage() {
         </div>
       </section>
 
-      {/* ENGINE */}
+      {/* BEST FOR */}
+      <section className="py-20 px-6 lg:px-8">
+        <div className="container mx-auto">
+          <div className="text-center mb-12">
+            <Eyebrow>Which Channel Fits</Eyebrow>
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">B2B or B2C decides the channel.</h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto text-lg leading-[1.7]">Selling to other businesses? Email leads the way. Selling to homeowners and consumers? Text, calls, and DMs do the heavy lifting. Most of our clients run two or more.</p>
+          </div>
+          <BestFor
+            title="Who each channel works for"
+            groups={[
+              { label: 'B2B: email outreach', items: ['Contractors selling commercial work', 'Property managers', 'General contractors', 'Builders', 'Staffing firms', 'Agencies and consultants'] },
+              { label: 'B2C or B2B: text, calling, and DMs', items: ['Home service contractors', 'Real estate teams', 'Med spas and salons', 'Gyms', 'Sales teams with setters', 'Any business with a past customer list'] },
+            ]}
+            replacesTitle="Manual prospecting and follow up"
+            replaces={[
+              'Appointment setters and SDRs cold emailing by hand',
+              'Researchers building lead lists in spreadsheets',
+              'Buying stale lead lists that bounce',
+              'Manual follow ups, reminders, and no-show chasing',
+              'Logging call outcomes and notes by hand',
+              'Answering social DMs one at a time',
+            ]}
+          />
+        </div>
+      </section>
+
+
       <section className="py-20 px-6 lg:px-8">
         <div className="container mx-auto">
           <div className="text-center mb-14">

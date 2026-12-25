@@ -13,7 +13,6 @@ const nextConfig = {
       // TEMPORARY: new nav routes point at existing pages until Steps 3 and 4 build the real ones.
       { source: '/services', destination: '/#services', permanent: false },
       { source: '/services/backend-systems', destination: '/automations', permanent: false },
-      { source: '/services/ai-agents', destination: '/ai-agents', permanent: false },
       { source: '/services/ai-built-applications', destination: '/services/ai-websites', permanent: true },
       { source: '/services/multi-service', destination: '/coming-soon', permanent: false },
       { source: '/testimonials', destination: '/proof', permanent: false },

@@ -39,3 +39,43 @@ export function ShotFrame({ src, alt, w, h, label, sizes, priority = false }: { 
     </figure>
   );
 }
+
+type BestForGroup = { label: string; items: string[] };
+
+export function BestFor({ title = 'Who this is for', subtitle, groups, replaces, replacesTitle = 'What it replaces' }: { title?: string; subtitle?: string; groups: BestForGroup[]; replaces: string[]; replacesTitle?: string }) {
+  return (
+    <div className="grid lg:grid-cols-2 gap-6">
+      <div className="glass-card rounded-2xl p-7 border border-primary/20">
+        <p className="text-xs uppercase tracking-widest text-primary mb-2">Best for</p>
+        <h3 className="text-2xl font-bold text-white mb-2">{title}</h3>
+        {subtitle && <p className="text-sm text-muted-foreground leading-[1.7] mb-5">{subtitle}</p>}
+        <div className="space-y-5">
+          {groups.map((g) => (
+            <div key={g.label}>
+              <p className="text-xs font-semibold text-white/80 uppercase tracking-wide mb-2">{g.label}</p>
+              <div className="flex flex-wrap gap-2">
+                {g.items.map((it) => (
+                  <span key={it} className="text-xs rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-primary">{it}</span>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div className="rounded-2xl p-7 border border-primary/40 bg-primary/5">
+        <p className="text-xs uppercase tracking-widest text-primary mb-2">Replaces</p>
+        <h3 className="text-2xl font-bold text-white mb-5">{replacesTitle}</h3>
+        <ul className="space-y-3">
+          {replaces.map((r) => (
+            <li key={r} className="flex items-start gap-3 text-sm text-foreground/90 leading-[1.6]">
+              <span className="mt-1 w-4 h-4 rounded-full border border-primary/50 flex items-center justify-center flex-shrink-0">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary" />
+              </span>
+              {r}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  );
+}

@@ -16,6 +16,7 @@ import {
   Workflow,
 } from 'lucide-react';
 import { CalWidget } from '@/components/cal-widget';
+import { BestFor } from '@/components/service-ui';
 
 const SITE_URL = 'https://www.otaisystems.com';
 
@@ -148,7 +149,29 @@ export default function AiWebsitesPage() {
         </div>
       </section>
 
-      {/* PORTFOLIO */}
+      {/* BEST FOR */}
+      <section className="py-16 px-6 lg:px-8">
+        <div className="container mx-auto">
+          <BestFor
+            title="Home service contractors"
+            subtitle="Every AI website we build is designed for contractors who need homeowners in their area to find them, trust them, and book them."
+            groups={[
+              { label: 'Business type', items: ['B2C', 'Local service businesses'] },
+              { label: 'Trades', items: ['Painters', 'Roofers', 'HVAC', 'Plumbers', 'Electricians', 'Landscapers', 'Pressure washing', 'Carpenters', 'Remodelers', 'Builders'] },
+            ]}
+            replacesTitle="Your web designer and SEO agency"
+            replaces={[
+              'A web designer or agency building a template site',
+              'A separate SEO agency charging every month to get you found',
+              'Copying form leads into your CRM by hand',
+              'Slow replies to website inquiries',
+              'Paying for a site that looks nice but never ranks or converts',
+            ]}
+          />
+        </div>
+      </section>
+
+
       <section id="portfolio" className="py-20 px-6 lg:px-8 scroll-mt-24">
         <div className="container mx-auto">
           <div className="text-center mb-14">
