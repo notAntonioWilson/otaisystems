@@ -84,12 +84,12 @@ export default function Home() {
   };
 
   const clients = [
-    { name: 'Cald.W Realtors', label: 'Real Estate' },
-    { name: 'The Ag. Realtors', label: 'Luxury Real Estate' },
-    { name: 'Next Level Carpentry', img: '/images/nextlevel-logo.png', label: 'Contractors' },
-    { name: 'Premier Sea Moss', img: '/images/premier-seamoss-logo.png', label: 'Health & Wellness' },
+    { name: 'Next Level Carpentry', img: '/images/nextlevel-logo.png', label: 'Trim Carpentry' },
+    { name: 'Are You Washed', img: '/images/logos/are-you-washed.png', label: 'Pressure Washing' },
+    { name: 'Woolfman Lawn', img: '/images/logos/woolfman-lawn.png', label: 'Lawn Care' },
     { name: 'Elite Paint', img: '/images/elite-paint-logo.jpg', label: 'Home Renovations' },
-    { name: 'AI Startups', label: 'Artificial Intelligence' },
+    { name: 'Direct Staff', img: '/images/logos/direct-staff.png', label: 'Engineering Staffing' },
+    { name: 'Jennifer Zardus', img: '/images/logos/jennifer-zardus.png', label: 'Real Estate' },
   ];
 
   const demoAgents = [
@@ -158,8 +158,8 @@ export default function Home() {
             {clients.map((client, i) => (
               <motion.div key={client.name} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.08 }} className="flex flex-col items-center gap-2">
                 {client.img ? (
-                  <div className="w-12 h-12 rounded-full overflow-hidden border border-primary/20 bg-white/5">
-                    <Image src={client.img} alt={client.name} width={48} height={48} sizes="48px" className="object-cover w-full h-full" />
+                  <div className="w-14 h-14 rounded-full overflow-hidden border border-primary/20 bg-white flex items-center justify-center">
+                    <Image src={client.img} alt={`${client.name} logo`} width={56} height={56} sizes="56px" className="object-contain w-full h-full p-1.5" />
                   </div>
                 ) : (
                   <div className="w-12 h-12 rounded-full border border-primary/20 bg-primary/5 flex items-center justify-center">
@@ -258,7 +258,7 @@ export default function Home() {
           </div>
           <div className="grid md:grid-cols-2 gap-6">
             {[
-              { icon: '🖥️', title: 'AI Websites', tagline: 'Websites. SEO. Apps.', description: 'AI powered websites, SEO built to rank in Michigan, and custom web apps and client portals that turn traffic into booked jobs.', link: '/services/ai-built-applications', cta: 'Explore AI Websites', items: ['AI Powered Websites', 'SEO', 'Custom Web Apps', 'Client Portals'] },
+              { icon: '🖥️', title: 'AI Websites', tagline: 'Websites. SEO. Apps.', description: 'AI powered websites, SEO built to rank in Michigan, and custom web apps and client portals that turn traffic into booked jobs.', link: '/services/ai-websites', cta: 'Explore AI Websites', items: ['AI Powered Websites', 'SEO', 'Custom Web Apps', 'Client Portals'] },
               { icon: '🏗️', title: 'Multi-Service', tagline: 'The Full Stack.', description: 'Fully automated business infrastructure. Backend, agents, outreach, and applications built together as one system that runs your operation.', link: '/services/multi-service', cta: 'Explore Multi-Service', items: ['Complete Automation Infrastructure', 'Connected AI Systems', 'Custom Dashboards', 'Ongoing Optimization'] },
             ].map((s, i) => (
               <motion.div key={s.title} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1, duration: 0.5 }} className="glass-card rounded-2xl p-7 flex flex-col group hover:border-primary/40 transition-all duration-300 cursor-pointer" onClick={() => window.location.href = s.link}>

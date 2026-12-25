@@ -15,7 +15,7 @@ const nextConfig = {
       { source: '/services/backend-systems', destination: '/automations', permanent: false },
       { source: '/services/ai-agents', destination: '/ai-agents', permanent: false },
       { source: '/services/automated-outreach', destination: '/lead-gen', permanent: false },
-      { source: '/services/ai-built-applications', destination: '/coming-soon', permanent: false },
+      { source: '/services/ai-built-applications', destination: '/services/ai-websites', permanent: true },
       { source: '/services/multi-service', destination: '/coming-soon', permanent: false },
       { source: '/testimonials', destination: '/proof', permanent: false },
     ];
