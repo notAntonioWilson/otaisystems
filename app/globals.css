@@ -204,3 +204,17 @@
 .bs-flow { animation: bs-flow 8s linear infinite; }
 .bs-star { animation: bs-star 8s ease-out infinite; }
 @media (prefers-reduced-motion: reduce) { .bs-step, .bs-dot, .bs-flow, .bs-star { animation: none; } }
+
+/* Multi-Service: animated stack and flow */
+@keyframes ms-lit { 0%, 100% { border-color: rgba(255,255,255,0.08); background: rgba(255,255,255,0.02); } 4%, 14% { border-color: rgba(139,92,246,0.6); background: rgba(139,92,246,0.10); } 20% { border-color: rgba(255,255,255,0.08); background: rgba(255,255,255,0.02); } }
+@keyframes ms-lit3 { 0%, 100% { border-color: rgba(255,255,255,0.08); background: rgba(255,255,255,0.02); } 8%, 28% { border-color: rgba(139,92,246,0.6); background: rgba(139,92,246,0.12); } 36% { border-color: rgba(255,255,255,0.08); background: rgba(255,255,255,0.02); } }
+@keyframes ms-dotlit { 0%, 100% { background: rgb(32,24,52); color: rgb(167,139,250); box-shadow: none; } 4%, 14% { background: rgb(139,92,246); color: #fff; box-shadow: 0 0 18px rgba(139,92,246,0.7); } 20% { background: rgb(32,24,52); color: rgb(167,139,250); box-shadow: none; } }
+@keyframes ms-fall { 0% { top: -20%; opacity: 0; } 20% { opacity: 1; } 100% { top: 100%; opacity: 0; } }
+@keyframes ms-run { 0% { top: 0%; opacity: 0; } 5% { opacity: 1; } 95% { opacity: 1; } 100% { top: 100%; opacity: 0; } }
+.ms-layer { animation: ms-lit 7s ease-in-out infinite; }
+.ms-src { animation: ms-lit3 3.6s ease-in-out infinite; }
+.ms-drop { animation: ms-fall 1.2s linear infinite; }
+.ms-step { animation: ms-lit 12s ease-in-out infinite; }
+.ms-dot { animation: ms-dotlit 12s ease-in-out infinite; }
+.ms-flow { animation: ms-run 12s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .ms-layer, .ms-src, .ms-drop, .ms-step, .ms-dot, .ms-flow { animation: none; } }

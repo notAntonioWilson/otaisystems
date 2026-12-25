@@ -287,8 +287,8 @@ export default function BackendSystemsPage() {
                     { t: 'Reminder scheduled', d: 'Next maintenance or seasonal service' },
                     { t: 'Reactivation campaign', d: 'Past customers invited back before the slow season' },
                   ].map((s, i) => (
-                    <div key={s.t} className="bs-step relative flex items-center gap-4 rounded-xl border px-3 py-3" style={{ animationDelay: `${i * 2 - 8}s` }}>
-                      <span className="bs-dot relative z-10 w-8 h-8 rounded-full text-sm font-bold flex items-center justify-center flex-shrink-0" style={{ animationDelay: `${i * 2 - 8}s` }}>{i + 1}</span>
+                    <div key={s.t} className="bs-step relative flex items-center gap-4 rounded-xl border border-white/10 px-3 py-3" style={{ animationDelay: `${i * 2 - 8}s` }}>
+                      <span className="bs-dot bg-[rgb(32,24,52)] text-violet-400 relative z-10 w-8 h-8 rounded-full text-sm font-bold flex items-center justify-center flex-shrink-0" style={{ animationDelay: `${i * 2 - 8}s` }}>{i + 1}</span>
                       <div>
                         <p className="text-white font-semibold">{s.t}</p>
                         <p className="text-sm text-muted-foreground">{s.d}</p>
