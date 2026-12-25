@@ -99,16 +99,10 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
     keywords: post.keywords.join(', '),
   };
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: post.faqs.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })),
-  };
 
   return (
     <div className="min-h-screen">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       <article>
         <header className="relative pt-32 pb-10 px-6 lg:px-8 overflow-hidden">
@@ -151,15 +145,6 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
               </div>
             </div>
 
-            <h2 className="text-2xl md:text-3xl font-bold text-white mt-12 mb-6">Frequently asked questions</h2>
-            <div className="space-y-4">
-              {post.faqs.map((f) => (
-                <div key={f.question} className="rounded-xl border border-border bg-card/50 p-6">
-                  <h3 className="text-lg font-semibold text-white mb-2">{f.question}</h3>
-                  <p className="text-muted-foreground leading-[1.7]">{f.answer}</p>
-                </div>
-              ))}
-            </div>
           </div>
         </div>
       </article>

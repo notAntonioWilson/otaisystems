@@ -22,7 +22,6 @@ export type BlogPost = {
   keywords: string[];
   readMinutes: number;
   body: BlogBlock[];
-  faqs: { question: string; answer: string }[];
 };
 
 const portrait = (file: string, alt: string): BlogImage => ({ src: `/images/blog/${file}`, alt, width: 960, height: 1280 });
@@ -232,33 +231,6 @@ export const posts: BlogPost[] = [
         alt: 'Antonio Wilson, founder of OTAI Systems, at work on a client build',
         width: 960,
         height: 1280,
-      },
-    ],
-    faqs: [
-      {
-        question: 'What is the difference between an AI agent and an automation?',
-        answer:
-          'An automation runs a process across your software using fixed steps, the same way every time. An AI agent is an LLM connected to your tools that decides how to complete a task. The strongest systems for contractors combine both: automation for structure, agents for the steps that need judgment.',
-      },
-      {
-        question: 'Is ChatGPT an AI agent?',
-        answer:
-          'On its own, ChatGPT is an LLM. You talk to it and it responds. It becomes part of an AI agent when it is connected to your tools, given a goal, and set to run tasks without you asking each time.',
-      },
-      {
-        question: 'Which should a home service contractor start with?',
-        answer:
-          'Start with an LLM to plan, then build one simple agent for your most expensive problem, usually missed calls or slow follow up. An AI receptionist or missed call text back is the most common first build. Once that runs reliably, build the full automation around it.',
-      },
-      {
-        question: 'How much does AI automation cost for a small business?',
-        answer:
-          'It depends on the scope. A single AI agent is a focused build with a fixed scope. A fully automated business system is priced by the number of systems and integrations. At OTAI Systems every project is 50% upfront and 50% on completion, and we scope it on the strategy call so you know the number before anything is built.',
-      },
-      {
-        question: 'Do you only work with contractors in Michigan?',
-        answer:
-          'Michigan is our home base and most of our clients are here, but every system we build is remote-first. We build AI agents and automation for home service contractors anywhere in the United States.',
       },
     ],
   },
