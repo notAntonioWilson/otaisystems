@@ -99,7 +99,7 @@ export default function AboutPage() {
                 I started in marketing three years ago. I learned how businesses grow, what makes people buy, and what makes campaigns fail. Then AI showed up and changed everything. Not just what's possible, but how fast you can get there. I went all in.
               </p>
               <p>
-                Over the last year I've built AI systems professionally: voice agents, automation pipelines, outreach systems, client dashboards. I've worked with realtors, AI startups, contractors, and app companies. Every build is different. Every build is custom. I don't copy-paste and call it done.
+                Over the last year I've built AI systems professionally: voice agents, automation pipelines, outreach systems, client dashboards. I've worked with contractors, AI startups, and app companies. Every build is different. Every build is custom. I don't copy-paste and call it done.
               </p>
               <p className="text-white font-semibold text-lg">
                 The philosophy that runs everything I do: the easiest way to make money is to make the other person money first.

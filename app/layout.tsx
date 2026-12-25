@@ -7,7 +7,7 @@ import { DeferredScripts } from '@/components/deferred-scripts';
 
 const SITE_URL = 'https://www.otaisystems.com';
 const SITE_TITLE = 'Custom AI Automation Agency in Michigan | OTAI Systems';
-const SITE_DESC = 'OTAI Systems builds custom AI automations, AI agents, automated outreach, and AI powered websites for contractors, realtors, and businesses across Michigan.';
+const SITE_DESC = 'OTAI Systems builds custom AI automations, AI agents, automated outreach, and AI powered websites for home service contractors across Michigan.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     'integration', 'integrations', 'custom', 'consulting', 'n8n',
     'outreach', 'leads', 'lead', 'prospecting', 'reactivation', 'followup', 'chatbot', 'voicebot', 'receptionist', 'voice',
     'scheduling', 'booking', 'CRM', 'software', 'app', 'apps', 'website', 'websites', 'SEO', 'development',
-    'contractors', 'contractor', 'realtors', 'realtor', 'builders', 'remodeling', 'roofing', 'HVAC', 'plumbing', 'landscaping', 'painting', 'carpentry',
+    'contractors', 'contractor', 'trades', 'homeowners', 'builders', 'remodeling', 'roofing', 'HVAC', 'plumbing', 'landscaping', 'painting', 'carpentry',
     'Michigan', 'OTAI', 'otaisystems'
   ],
   alternates: { canonical: '/' },
@@ -72,7 +72,7 @@ const schemaData = {
   "logo": `${SITE_URL}/images/logo.png`,
   "image": `${SITE_URL}/images/og-image.png`,
   "telephone": "+1-586-419-7309",
-  "description": "OTAI Systems builds custom AI automations, AI agents, AI receptionists, automated outreach, and AI powered websites for contractors, realtors, and businesses across Michigan.",
+  "description": "OTAI Systems builds custom AI automations, AI agents, AI receptionists, automated outreach, and AI powered websites for home service contractors across Michigan.",
   "founder": {
     "@type": "Person",
     "name": "Antonio Wilson",
@@ -86,7 +86,7 @@ const schemaData = {
   "knowsAbout": [
     "AI automation", "AI agents", "AI receptionists", "workflow automation", "backend systems", "automated outreach",
     "cold email automation", "lead reactivation", "CRM automation", "AI web development", "n8n",
-    "contractors", "home services", "real estate"
+    "contractors", "home services", "roofing", "HVAC", "plumbing", "painting", "landscaping", "remodeling"
   ],
   "serviceType": [
     "Backend Systems",

@@ -18,9 +18,6 @@ const nextConfig = {
       { source: '/services/ai-built-applications', destination: '/coming-soon', permanent: false },
       { source: '/services/multi-service', destination: '/coming-soon', permanent: false },
       { source: '/testimonials', destination: '/proof', permanent: false },
-      // Blog and Newsletter: coming soon until Steps 5 and 6.
-      { source: '/blog', destination: '/coming-soon', permanent: false },
-      { source: '/newsletter', destination: '/coming-soon', permanent: false },
     ];
   },
 };

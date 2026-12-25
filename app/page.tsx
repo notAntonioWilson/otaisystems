@@ -132,7 +132,7 @@ export default function Home() {
                 <span className="gradient-text">Behind Business Growth.</span>
               </motion.h1>
               <motion.p variants={fadeUp} custom={2} className="text-lg text-muted-foreground mb-8 leading-[1.7] max-w-xl">
-                We cut costs, make money, and provide speed to success. Custom AI systems for contractors, realtors, and businesses across Michigan: backend automations, AI agents, and outreach systems built to perform from day one.
+                We cut costs, make money, and provide speed to success. Custom AI systems for home service contractors across Michigan: backend automations, AI agents, and outreach systems built to perform from day one.
               </motion.p>
               <motion.div variants={fadeUp} custom={3} className="flex flex-col sm:flex-row gap-4">
                 <DripButton onClick={() => scrollToSection('demos')}>See It Working</DripButton>
@@ -199,7 +199,7 @@ export default function Home() {
           <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }} className="text-center mb-14">
             <Badge className="mb-4 bg-primary/10 text-primary border-primary/20 text-xs tracking-widest uppercase">The Problem We Solve</Badge>
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">You are losing money in the gaps.</h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto text-lg leading-[1.7]">Most contractors and realtors do not have a lead problem. They have a follow through problem. The calls, the follow ups, the paperwork, the leads that went cold. That is where the revenue leaks.</p>
+            <p className="text-muted-foreground max-w-2xl mx-auto text-lg leading-[1.7]">Most home service contractors do not have a lead problem. They have a follow through problem. The calls, the follow ups, the paperwork, the leads that went cold. That is where the revenue leaks.</p>
           </motion.div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
@@ -311,7 +311,7 @@ export default function Home() {
         <div className="container mx-auto">
           <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }} className="text-center mb-10">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">Hear it directly.</h2>
-            <p className="text-lg text-muted-foreground">Client testimonials from Michigan contractors and realtors.</p>
+            <p className="text-lg text-muted-foreground">Client testimonials from Michigan home service contractors.</p>
           </motion.div>
           <div className="grid lg:grid-cols-3 gap-6 items-start max-w-6xl mx-auto">
             {/* Left: Josh text testimonial */}
@@ -384,10 +384,10 @@ export default function Home() {
             <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeLeft}>
               <Badge className="mb-5 bg-primary/10 text-primary border-primary/20 text-xs tracking-widest uppercase">Strategic AI Consulting</Badge>
               <h2 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-[1.15]">We also work inside your organization.</h2>
-              <p className="text-muted-foreground leading-[1.8] mb-6 text-base">Beyond building systems, we embed directly into contracting companies, real estate teams, home service businesses, and AI startups to architect their AI strategy from the inside.</p>
+              <p className="text-muted-foreground leading-[1.8] mb-6 text-base">Beyond building systems, we embed directly into contracting companies, home service businesses, builders, and remodelers to architect their AI strategy from the inside.</p>
               <p className="text-muted-foreground leading-[1.8] mb-8 text-base">If your team needs someone who understands both the technology and the business outcome, and can wire the two together, that's exactly what we do.</p>
               <div className="grid grid-cols-2 gap-4">
-                {['Contractors & Builders', 'Real Estate Teams', 'Home Service Businesses', 'AI Startups'].map((type, i) => (
+                {['Contractors & Builders', 'Roofing & HVAC', 'Home Service Businesses', 'Remodelers & Trades'].map((type, i) => (
                   <motion.div key={type} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.08 }} className="glass-card rounded-lg px-4 py-3 text-sm font-medium text-white/80 flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0" />{type}
                   </motion.div>
@@ -448,7 +448,7 @@ export default function Home() {
               <h2 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-[1.15]">Built in Michigan by someone who works like it matters.</h2>
               <div className="space-y-5 text-muted-foreground leading-[1.8] text-base">
                 <p>I work 16-hour days. Every day. Not because I have to. Because this is what I chose and I'm not stopping until OTAI is the biggest AI company in the world.</p>
-                <p>3 years in marketing. Over a year building AI automation systems professionally for contractors, realtors, and businesses across Michigan. I understand both sides: how to grow a business and how to automate it. That combination is rare and it's exactly why my clients get results.</p>
+                <p>3 years in marketing. Over a year building AI automation systems professionally for home service contractors across Michigan. I understand both sides: how to grow a business and how to automate it. That combination is rare and it's exactly why my clients get results.</p>
                 <p>My philosophy is simple: <span className="text-white font-semibold">the easiest way to make money is to make the other person money first.</span> I'm ruthless about that. Your growth is the only metric I care about.</p>
                 <p>Honest when it's uncomfortable. Loyal once we're working together. Direct about what will and won't work. I don't build systems to impress. I build them to perform.</p>
               </div>

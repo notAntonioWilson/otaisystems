@@ -58,8 +58,8 @@ export function Footer() {
               <span className="text-xl font-bold gradient-text">OTAI Systems</span>
             </Link>
             <p className="text-sm text-muted-foreground mb-5 leading-[1.6]">
-              Custom AI automations, AI agents, and outreach systems for contractors, realtors, and
-              businesses across Michigan.
+              Custom AI automations, AI agents, and outreach systems for home service
+              contractors across Michigan.
             </p>
             <div className="flex gap-4">
               {socialLinks.map(({ icon: Icon, href, label }) => (
@@ -86,7 +86,6 @@ export function Footer() {
               <Link href="/services" className="text-muted-foreground hover:text-primary transition-colors hover:underline underline-offset-4">Services</Link>
               <Link href="/testimonials" className="text-muted-foreground hover:text-primary transition-colors hover:underline underline-offset-4">Testimonials</Link>
               <Link href="/blog" className="text-muted-foreground hover:text-primary transition-colors hover:underline underline-offset-4">Blog</Link>
-              <Link href="/newsletter" className="text-muted-foreground hover:text-primary transition-colors hover:underline underline-offset-4">Newsletter</Link>
               <Link href="/about" className="text-muted-foreground hover:text-primary transition-colors hover:underline underline-offset-4">About</Link>
               <button onClick={() => scrollToSection('pricing')} className="text-muted-foreground hover:text-primary transition-colors hover:underline underline-offset-4 text-left">Pricing</button>
               <button onClick={() => scrollToSection('book')} className="text-muted-foreground hover:text-primary transition-colors hover:underline underline-offset-4 text-left">Book a Call</button>

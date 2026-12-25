@@ -52,7 +52,6 @@ export function NavBar() {
   const navLinks = [
     { label: 'Testimonials', href: '/testimonials' },
     { label: 'Blog', href: '/blog' },
-    { label: 'Newsletter', href: '/newsletter' },
     { label: 'About', href: '/about' },
   ];
 

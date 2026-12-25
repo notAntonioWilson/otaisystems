@@ -1,6 +1,6 @@
 # OTAI Systems
 
-> OTAI Systems is a custom AI automation agency based in Michigan. We build backend systems, AI agents, automated outreach, and AI websites for contractors, home service businesses, realtors, and growing companies across Michigan and the United States. Founded and run by Antonio Wilson.
+> OTAI Systems is a custom AI automation agency based in Michigan. We build backend systems, AI agents, automated outreach, and AI websites for home service contractors and growing companies across Michigan and the United States. Founded and run by Antonio Wilson.
 
 Tagline: We cut costs, make money, and provide speed to success.
 
@@ -14,7 +14,7 @@ Tagline: We cut costs, make money, and provide speed to success.
 
 ## Who we serve
 
-Contractors, builders, remodelers, roofers, HVAC companies, plumbers, painters, landscapers, carpenters, realtors, and real estate teams. Primary market is Michigan, including Oakland County, Macomb County, Ann Arbor, and Grand Rapids. We work with clients across the United States.
+Contractors, builders, remodelers, roofers, HVAC companies, plumbers, painters, landscapers, carpenters, electricians, and pressure washing companies. Primary market is Michigan, including Oakland County, Macomb County, Ann Arbor, and Grand Rapids. We work with clients across the United States.
 
 ## How we work
 
@@ -36,6 +36,8 @@ Every system is custom. No templates. 50% upfront, 50% on completion, with month
 - Proof: https://www.otaisystems.com/proof
 - Results: https://www.otaisystems.com/results
 - About Antonio Wilson: https://www.otaisystems.com/about
+- Blog: https://www.otaisystems.com/blog
+- AI Agents vs Automation vs LLMs: https://www.otaisystems.com/blog/ai-agents-vs-automation-vs-llms
 
 ## Social
 
