@@ -143,7 +143,9 @@ export default function Home() {
               </motion.div>
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 32 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.7, delay: 0.3 }}>
-              <VideoCard poster="" src="Dpk6LCOa24w" alt="OTAI Systems Introduction" videoId="hero-video" isYouTube={true} />
+              <div className="w-full max-w-[320px] mx-auto">
+                <TestimonialVideo src="/videos/testimonial-direct-staff-3.mp4" poster="/videos/testimonial-direct-staff-3-poster.webp" name="Angelo Peruzzi" company="Direct Staff Inc. · 117+ leads with OTAI" />
+              </div>
             </motion.div>
           </div>
 
