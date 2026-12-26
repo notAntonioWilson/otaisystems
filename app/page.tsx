@@ -43,12 +43,13 @@ function SectionHead({ eyebrow, title, sub, center = true }: { eyebrow: string; 
 }
 
 const clients = [
-  { name: 'Next Level Carpentry', img: '/images/nextlevel-logo.png', label: 'Trim Carpentry' },
-  { name: 'Are You Washed', img: '/images/logos/are-you-washed.png', label: 'Pressure Washing' },
-  { name: 'Woolfman Lawn', img: '/images/logos/woolfman-lawn.png', label: 'Lawn Care' },
-  { name: 'Elite Paint', img: '/images/elite-paint-logo.jpg', label: 'Home Renovations' },
-  { name: 'Direct Staff', img: '/images/logos/direct-staff.png', label: 'Engineering Staffing' },
-  { name: 'Jennifer Zardus', img: '/images/logos/jennifer-zardus.png', label: 'Real Estate' },
+  { name: 'Next Level Carpentry', img: '/images/nextlevel-logo.png', label: 'Trim Carpentry', scale: 1.12 },
+  { name: 'Are You Washed', img: '/images/logos/are-you-washed.png', label: 'Pressure Washing', scale: 1.1 },
+  { name: 'Woolfman Lawn', img: '/images/logos/woolfman-lawn.png', label: 'Lawn Care', scale: 1.1 },
+  { name: 'Elite Paint', img: '/images/elite-paint-logo.jpg', label: 'Home Renovations', scale: 1.08 },
+  { name: 'Direct Staff', img: '/images/logos/direct-staff.png', label: 'Engineering Staffing', scale: 1.45 },
+  { name: 'Premier Sea Moss', img: '/images/premier-seamoss-logo.png', label: 'E-Commerce', scale: 1.04 },
+  { name: 'Jennifer Zardus', img: '/images/logos/jennifer-zardus.png', label: 'Real Estate', scale: 1.1 },
 ];
 
 const roles = [
@@ -169,15 +170,15 @@ export default function Home() {
       {/* TRUST STRIP */}
       <section className="py-8 px-6 border-y border-primary/10 bg-black/20">
         <div className="container mx-auto">
-          <p className="text-center text-[11px] text-muted-foreground tracking-widest uppercase mb-6">Trusted by Michigan businesses</p>
-          <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center sm:justify-center gap-x-6 sm:gap-x-10 gap-y-5">
+          <p className="text-center text-[11px] text-muted-foreground tracking-widest uppercase mb-6">Businesses that trust OTAI</p>
+          <div className="grid grid-cols-4 md:grid-cols-7 gap-x-3 gap-y-6 max-w-5xl mx-auto">
             {clients.map((c) => (
-              <div key={c.name} className="flex items-center gap-3">
-                <div className="w-11 h-11 rounded-full overflow-hidden border border-primary/20 bg-white flex items-center justify-center">
-                  <Image src={c.img} alt={`${c.name} logo`} width={44} height={44} sizes="44px" className="object-contain w-full h-full p-1" />
+              <div key={c.name} className="flex flex-col items-center text-center gap-2">
+                <div className="w-14 h-14 sm:w-[72px] sm:h-[72px] flex-shrink-0 rounded-full overflow-hidden ring-2 ring-primary/30 bg-white">
+                  <Image src={c.img} alt={`${c.name} logo`} width={72} height={72} sizes="72px" className="object-cover w-full h-full" style={{ transform: `scale(${c.scale})` }} />
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-white/85 leading-tight">{c.name}</p>
+                  <p className="text-xs sm:text-sm font-semibold text-white/85 leading-tight">{c.name}</p>
                   <p className="text-[11px] text-muted-foreground">{c.label}</p>
                 </div>
               </div>
