@@ -10,11 +10,13 @@ const nextConfig = {
   },
   async redirects() {
     return [
-      // TEMPORARY: new nav routes point at existing pages until Steps 3 and 4 build the real ones.
-      { source: '/services', destination: '/#services', permanent: false },
       { source: '/services/ai-built-applications', destination: '/services/ai-websites', permanent: true },
       { source: '/automations', destination: '/services/backend-systems', permanent: true },
-      { source: '/testimonials', destination: '/proof', permanent: false },
+      { source: '/proof', destination: '/testimonials', permanent: true },
+      { source: '/results', destination: '/testimonials', permanent: true },
+      { source: '/live-proof', destination: '/testimonials', permanent: true },
+      { source: '/ai-agents', destination: '/services/ai-agents', permanent: true },
+      { source: '/lead-gen', destination: '/services/automated-outreach', permanent: true },
     ];
   },
 };

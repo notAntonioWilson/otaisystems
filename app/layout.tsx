@@ -6,8 +6,8 @@ import { CursorTrail } from '@/components/cursor-trail';
 import { DeferredScripts } from '@/components/deferred-scripts';
 
 const SITE_URL = 'https://www.otaisystems.com';
-const SITE_TITLE = 'Custom AI Automation Agency in Michigan | OTAI Systems';
-const SITE_DESC = 'OTAI Systems builds custom AI automations, AI agents, automated outreach, and AI powered websites for home service contractors across Michigan.';
+const SITE_TITLE = 'AI Automation for Michigan Home Service Contractors | OTAI Systems';
+const SITE_DESC = 'AI receptionists, backend automation, automated outreach, and AI websites for Michigan home service contractors doing $2M to $10M a year. Fill the seats that slow you down without growing payroll.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -17,12 +17,11 @@ export const metadata: Metadata = {
   },
   description: SITE_DESC,
   keywords: [
-    'AI', 'automation', 'automations', 'automate', 'agent', 'agents', 'systems', 'workflow', 'workflows', 'backend',
-    'integration', 'integrations', 'custom', 'consulting', 'n8n',
-    'outreach', 'leads', 'lead', 'prospecting', 'reactivation', 'followup', 'chatbot', 'voicebot', 'receptionist', 'voice',
-    'scheduling', 'booking', 'CRM', 'software', 'app', 'apps', 'website', 'websites', 'SEO', 'development',
-    'contractors', 'contractor', 'trades', 'homeowners', 'builders', 'remodeling', 'roofing', 'HVAC', 'plumbing', 'landscaping', 'painting', 'carpentry',
-    'Michigan', 'OTAI', 'otaisystems'
+    'AI automation for contractors', 'AI automation agency Michigan', 'AI receptionist for contractors',
+    'AI answering service for contractors', 'home service business automation', 'contractor CRM automation',
+    'automated follow up for contractors', 'AI estimator for contractors', 'contractor lead generation Michigan',
+    'AI website for contractors', 'roofing company automation', 'HVAC AI receptionist', 'plumbing AI answering service',
+    'remodeling contractor automation', 'n8n automation agency', 'OTAI Systems'
   ],
   alternates: { canonical: '/' },
   icons: {
@@ -140,6 +139,7 @@ export default function RootLayout({
             __html: JSON.stringify(schemaData)
           }}
         />
+        <div className="site-glow" aria-hidden="true"><span className="grid" /><span className="g1" /><span className="g2" /><span className="g3" /></div>
         <CursorTrail />
         <NavBar />
         <main>{children}</main>

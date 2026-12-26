@@ -7,7 +7,7 @@ import { Eyebrow, CtaRow, ShotFrame, BestFor } from '@/components/service-ui';
 const SITE_URL = 'https://www.otaisystems.com';
 
 export const metadata: Metadata = {
-  title: 'AI Agents & AI Receptionists for Business',
+  title: 'AI Receptionists & AI Agents for Michigan Contractors',
   description:
     'AI voice receptionists, website chat agents, text agents, DM agents, and email agents that answer, qualify, book, and sort work 24/7 for contractors and service businesses.',
   alternates: { canonical: '/services/ai-agents' },
@@ -143,7 +143,6 @@ export default function AiAgentsPage() {
               </a>
             ))}
           </div>
-          <CtaRow />
         </div>
       </section>
 
@@ -202,7 +201,6 @@ export default function AiAgentsPage() {
               </ul>
             </div>
           </div>
-          <CtaRow secondaryHref="/services/backend-systems" secondaryLabel="See Backend Systems" />
         </div>
       </section>
 
@@ -280,7 +278,6 @@ export default function AiAgentsPage() {
               'Answering the same questions over and over',
             ]}
           />
-          <CtaRow />
         </div>
       </section>
 
@@ -375,7 +372,6 @@ export default function AiAgentsPage() {
               'Copying new leads from email into your CRM',
             ]}
           />
-          <CtaRow />
         </div>
       </section>
 

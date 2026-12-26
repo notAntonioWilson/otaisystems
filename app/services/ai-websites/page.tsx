@@ -21,7 +21,7 @@ import { BestFor } from '@/components/service-ui';
 const SITE_URL = 'https://www.otaisystems.com';
 
 export const metadata: Metadata = {
-  title: 'AI Websites & SEO for Contractors',
+  title: 'AI Websites & SEO for Michigan Contractors',
   description:
     'AI powered websites with SEO, AEO, and GEO built in for Michigan home service contractors. Built to rank, convert, and send every lead straight to your CRM.',
   alternates: { canonical: '/services/ai-websites' },
@@ -204,7 +204,6 @@ export default function AiWebsitesPage() {
               </div>
             ))}
           </div>
-          <CtaRow secondaryHref="#blueprint" secondaryLabel="How we build them" />
         </div>
       </section>
 
@@ -234,7 +233,6 @@ export default function AiWebsitesPage() {
                   </div>
                 ))}
               </div>
-              <CtaRow align="left" />
             </div>
 
             {/* Wireframe */}
@@ -340,7 +338,6 @@ export default function AiWebsitesPage() {
               Traffic from people <span className="text-white font-semibold">in your area</span>, <span className="text-white font-semibold">looking for your services</span>, who found you through <span className="text-white font-semibold">the keywords that matter most in your industry</span>. Not random clicks. Homeowners ready to hire. That is what we build into every site.
             </p>
           </div>
-          <CtaRow />
         </div>
       </section>
 
@@ -368,7 +365,6 @@ export default function AiWebsitesPage() {
               </div>
             ))}
           </div>
-          <CtaRow secondaryHref="#foundation" secondaryLabel="What happens after the form" />
         </div>
       </section>
 
@@ -457,7 +453,6 @@ export default function AiWebsitesPage() {
               </div>
             ))}
           </div>
-          <CtaRow secondaryHref="#portfolio" secondaryLabel="See all client sites" />
         </div>
       </section>
 

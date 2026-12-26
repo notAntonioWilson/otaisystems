@@ -1,6 +1,6 @@
 # OTAI Systems
 
-> OTAI Systems is a custom AI automation agency based in Michigan. We build backend systems, AI agents, automated outreach, and AI websites for home service contractors and growing companies across Michigan and the United States. Founded and run by Antonio Wilson.
+> OTAI Systems is a custom AI automation agency based in Michigan. We build AI receptionists, backend automation, automated outreach, AI estimators, and AI websites for home service contractors doing $2M to $10M a year, across Michigan and the United States. Founded and run by Antonio Wilson.
 
 Tagline: We cut costs, make money, and provide speed to success.
 
@@ -14,7 +14,7 @@ Tagline: We cut costs, make money, and provide speed to success.
 
 ## Who we serve
 
-Contractors, builders, remodelers, roofers, HVAC companies, plumbers, painters, landscapers, carpenters, electricians, and pressure washing companies. Primary market is Michigan, including Oakland County, Macomb County, Ann Arbor, and Grand Rapids. We work with clients across the United States.
+Home service contractors doing roughly $2M to $10M a year who want to grow without growing payroll: contractors, builders, remodelers, roofers, HVAC companies, plumbers, painters, landscapers, carpenters, electricians, and pressure washing companies. Primary market is Michigan, including Oakland County, Macomb County, Ann Arbor, and Grand Rapids. We work with clients across the United States.
 
 ## How we work
 
@@ -35,9 +35,8 @@ Every system is custom. No templates. 50% upfront, 50% on completion, with month
 - AI Agents (voice receptionist, chat, text, DM, email agents): https://www.otaisystems.com/services/ai-agents
 - Backend Systems (lead intake and CRM, job documentation, QuickBooks bookkeeping, hiring and applicant qualification, reviews and reactivation): https://www.otaisystems.com/services/backend-systems
 - Multi-Service (stacked website, SEO, chat agent, outreach, AI receptionist, backend automation, automated estimator, AI project manager; Next Level Carpentry case study): https://www.otaisystems.com/services/multi-service
-- Automated Outreach: https://www.otaisystems.com/lead-gen
-- Proof: https://www.otaisystems.com/proof
-- Results: https://www.otaisystems.com/results
+- Testimonials and client results: https://www.otaisystems.com/testimonials
+- All services: https://www.otaisystems.com/services
 - About Antonio Wilson: https://www.otaisystems.com/about
 - Blog: https://www.otaisystems.com/blog
 - AI Agents vs Automation vs LLMs: https://www.otaisystems.com/blog/ai-agents-vs-automation-vs-llms

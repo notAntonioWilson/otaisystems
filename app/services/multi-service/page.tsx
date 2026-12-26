@@ -7,7 +7,7 @@ import { Eyebrow, CtaRow, ShotFrame, BestFor } from '@/components/service-ui';
 const SITE_URL = 'https://www.otaisystems.com';
 
 export const metadata: Metadata = {
-  title: 'Multi-Service AI Systems for Contractors',
+  title: 'Multi-Service AI Systems for Michigan Contractors',
   description:
     'Stack an AI website, SEO, chat agent, outreach, AI receptionist, backend automation, automated estimating, and AI project management into one system that converts more leads and runs your contracting business.',
   alternates: { canonical: '/services/multi-service' },
@@ -216,6 +216,23 @@ export default function MultiServicePage() {
               <div className="rounded-xl border border-primary/40 bg-primary/10 px-4 py-4 text-center">
                 <p className="text-sm font-bold text-white">One lead pipeline</p>
                 <p className="text-xs text-muted-foreground">Logged, followed up with, and booked</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-16">
+            <p className="text-xs uppercase tracking-widest text-primary text-center mb-2">The results</p>
+            <h3 className="text-2xl md:text-3xl font-bold text-white text-center mb-8">What stacking did for Next Level.</h3>
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+              {[{ v: '$125K+', l: 'Revenue from website and campaign leads' }, { v: '40+', l: 'Leads generated' }, { v: '15+', l: 'Hire requests' }, { v: '7.3%', l: 'Click through rate from Google' }].map((x) => (
+                <div key={x.l} className="glass-card rounded-xl px-5 py-4"><p className="text-2xl md:text-3xl font-bold gradient-text">{x.v}</p><p className="text-xs text-muted-foreground leading-snug mt-1">{x.l}</p></div>
+              ))}
+            </div>
+            <div className="grid lg:grid-cols-5 gap-4">
+              <div className="lg:col-span-3"><ShotFrame src="/images/proof/systems/nlc-dashboard.webp" alt="Next Level Carpentry results dashboard: $125,000 plus revenue from website and campaign leads, 40 plus leads, 15 plus hire requests" w={905} h={423} label="Next Level · results dashboard" sizes="(max-width: 1024px) 100vw, 720px" /></div>
+              <div className="lg:col-span-2 space-y-4">
+                <ShotFrame src="/images/proof/systems/nlc-search-console.webp" alt="Google Search Console for Next Level Carpentry: 255 clicks, 3.51K impressions, 7.3% CTR" w={928} h={329} label="Google Search Console" sizes="(max-width: 1024px) 100vw, 480px" />
+                <ShotFrame src="/images/proof/systems/nlc-quote-request.webp" alt="Automated quote request notification for Next Level Carpentry" w={832} h={344} label="Automated quote request" sizes="(max-width: 1024px) 100vw, 480px" />
               </div>
             </div>
           </div>

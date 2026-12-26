@@ -19,7 +19,7 @@ import { Eyebrow, CtaRow, ShotFrame, BestFor } from '@/components/service-ui';
 const SITE_URL = 'https://www.otaisystems.com';
 
 export const metadata: Metadata = {
-  title: 'Automated Outreach for Contractors',
+  title: 'Automated Outreach for Michigan Contractors',
   description:
     'Automated email, text, cold calling, and DM outreach for Michigan home service contractors. AI finds the leads, researches each one, and books the calls.',
   alternates: { canonical: '/services/automated-outreach' },
@@ -144,8 +144,8 @@ export default function AutomatedOutreachPage() {
             {[
               { v: '1,200', l: 'Emails a day, the sweet spot' },
               { v: '97%', l: 'Open rate on one campaign' },
-              { v: '21', l: 'Opportunities from one campaign' },
-              { v: '$53,000', l: 'Pipeline from one campaign' },
+              { v: '68', l: 'Opportunities across 3 campaigns' },
+              { v: '$140,000', l: 'Pipeline across 3 campaigns' },
             ].map((s) => (
               <div key={s.l} className="glass-card rounded-2xl p-6 text-center border border-primary/20">
                 <p className="text-3xl md:text-4xl font-bold gradient-text mb-1">{s.v}</p>
@@ -191,7 +191,6 @@ export default function AutomatedOutreachPage() {
               ))}
             </div>
           </div>
-          <CtaRow />
         </div>
       </section>
 
@@ -244,7 +243,6 @@ export default function AutomatedOutreachPage() {
               </div>
             ))}
           </div>
-          <CtaRow secondaryHref="#email" secondaryLabel="See the email system" />
         </div>
       </section>
 
@@ -283,8 +281,8 @@ export default function AutomatedOutreachPage() {
           </div>
           <h3 className="text-2xl font-bold text-white text-center mb-8">Real campaign dashboards.</h3>
           <div className="grid md:grid-cols-2 gap-6">
-            <ShotFrame src="/images/proof/Screenshot_2025-10-14_at_11_00_21_AM.png" alt="Instantly campaign dashboard showing 2,486 sequences started and a 94% open rate" w={2176} h={896} label="Instantly · 2,486 sequences · 94% open rate" sizes="(max-width: 768px) 100vw, 560px" />
-            <ShotFrame src="/images/proof/Screenshot_2026-02-12_at_1_19_03_PM.png" alt="Instantly campaign dashboard showing 614 sequences started, a 74% open rate, and 2 opportunities worth $7,000" w={2184} h={940} label="Instantly · 614 sequences · 74% open rate · $7,000 pipeline" sizes="(max-width: 768px) 100vw, 560px" />
+            <ShotFrame src="/images/proof/systems/instantly-57k.webp" alt="Instantly campaign dashboard showing 4,726 sequences started, an 87% open rate, and 25 opportunities worth $57,000" w={1280} h={546} label="Instantly · 87% open rate · $57,000 pipeline" sizes="(max-width: 768px) 100vw, 560px" />
+            <ShotFrame src="/images/proof/systems/instantly-30k.webp" alt="Instantly campaign dashboard showing 5,430 sequences started, a 71% open rate, and 22 opportunities worth $30,000" w={1280} h={545} label="Instantly · 71% open rate · $30,000 pipeline" sizes="(max-width: 768px) 100vw, 560px" />
             <ShotFrame src="/images/proof/Screenshot_2026-02-02_at_5_27_50_PM.png" alt="Instantly step analytics showing a 4.44% reply rate on step one" w={2206} h={866} label="Instantly · step analytics" sizes="(max-width: 768px) 100vw, 560px" />
             <ShotFrame src="/images/proof/Screenshot_2025-10-14_at_11_00_45_AM.png" alt="Instantly campaign dashboard showing 21 opportunities worth $53,000" w={2150} h={916} label="Instantly · 21 opportunities · $53,000" sizes="(max-width: 768px) 100vw, 560px" />
           </div>
@@ -356,7 +354,6 @@ export default function AutomatedOutreachPage() {
               </ul>
             </div>
           </div>
-          <CtaRow secondaryHref="#text" secondaryLabel="See the text system" />
         </div>
       </section>
 
@@ -435,7 +432,6 @@ export default function AutomatedOutreachPage() {
               <p className="text-sm text-muted-foreground mt-3 leading-[1.6]">AI spots when someone is asking about a job, sends the application link, and tags them as an applicant, so sales DMs stay clean.</p>
             </div>
           </div>
-          <CtaRow />
         </div>
       </section>
 

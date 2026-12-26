@@ -7,7 +7,7 @@ import { Eyebrow, CtaRow, ShotFrame, BestFor } from '@/components/service-ui';
 const SITE_URL = 'https://www.otaisystems.com';
 
 export const metadata: Metadata = {
-  title: 'Backend Automation for Contractors',
+  title: 'Backend Automation for Michigan Contractors',
   description:
     'Workflow automation for home service companies: lead intake, job documentation, QuickBooks bookkeeping, hiring, and review systems built around the tools you already use.',
   alternates: { canonical: '/services/backend-systems' },
@@ -149,7 +149,6 @@ export default function BackendSystemsPage() {
               </a>
             ))}
           </div>
-          <CtaRow />
         </div>
       </section>
 
@@ -171,7 +170,10 @@ export default function BackendSystemsPage() {
             </div>
             <ShotFrame src="/images/backend/make-lead-routing.png" alt="Make.com lead routing automation that sorts form submissions by type, emails the customer and team, and logs each lead" w={1090} h={800} label="Make.com · lead intake and routing" sizes="(max-width: 1024px) 100vw, 560px" />
           </div>
-          <CtaRow />
+          <div className="mt-10 grid md:grid-cols-2 gap-4">
+            <ShotFrame src="/images/proof/systems/direct-staff-router.webp" alt="Direct Staff lead routing automation that splits website submissions into hiring requests and job seekers" w={470} h={370} label="Live for Direct Staff · lead routing" sizes="(max-width: 768px) 100vw, 560px" />
+            <ShotFrame src="/images/proof/systems/direct-staff-leads.webp" alt="Direct Staff website leads arriving as branded notification emails, contact details redacted" w={532} h={657} label="Direct Staff · leads delivered, redacted" sizes="(max-width: 768px) 100vw, 560px" />
+          </div>
         </div>
       </section>
 
@@ -219,7 +221,6 @@ export default function BackendSystemsPage() {
               <ShotFrame src="/images/backend/make-quickbooks-documentation.png" alt="Make.com QuickBooks automation creating sales receipts, bills, and deposits for a contractor and logging them to Google Sheets" w={1840} h={890} label="Make.com · QuickBooks bookkeeping automation" sizes="(max-width: 1024px) 100vw, 720px" />
             </div>
           </div>
-          <CtaRow />
         </div>
       </section>
 
@@ -299,7 +300,6 @@ export default function BackendSystemsPage() {
               </div>
             </div>
           </div>
-          <CtaRow secondaryHref="/services/automated-outreach" secondaryLabel="See Automated Outreach" />
         </div>
       </section>
 

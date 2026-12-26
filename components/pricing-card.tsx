@@ -10,13 +10,15 @@ interface PricingCardProps {
   description: string;
   features: string[];
   popular?: boolean;
+  tier?: string;
+  title?: string;
 }
 
-export function PricingCard({ label, description, features, popular = false }: PricingCardProps) {
+export function PricingCard({ label, description, features, popular = false, tier, title }: PricingCardProps) {
   const router = useRouter();
 
   const getIcon = () => {
-    switch(label) {
+    switch(tier ? tier.charAt(0).toUpperCase() + tier.slice(1) : label) {
       case 'Starter': return <Zap className="w-6 h-6 text-primary" />;
       case 'Professional': return <Briefcase className="w-6 h-6 text-primary" />;
       case 'Enterprise': return <Building2 className="w-6 h-6 text-primary" />;
@@ -25,8 +27,7 @@ export function PricingCard({ label, description, features, popular = false }: P
   };
 
   const handleScheduleClick = () => {
-    const tier = label.toLowerCase();
-    router.push(`/schedule/${tier}`);
+    router.push(`/schedule/${(tier || label).toLowerCase()}`);
   };
   return (
     <motion.div
@@ -45,7 +46,7 @@ export function PricingCard({ label, description, features, popular = false }: P
         <div className="mb-5">
           <div className="flex items-center gap-3 mb-3">
             {getIcon()}
-            <h3 className="text-xl font-bold">{label}</h3>
+            <h3 className="text-xl font-bold">{title || label}</h3>
             {popular && (
               <span className="ml-auto text-xs font-semibold bg-primary/20 text-primary px-3 py-1 rounded-full border border-primary/30">
                 Popular
@@ -67,7 +68,7 @@ export function PricingCard({ label, description, features, popular = false }: P
         </button>
 
         <div className="mb-3">
-          <h4 className="text-sm font-semibold text-muted-foreground">What's Included:</h4>
+          <h4 className="text-sm font-semibold text-muted-foreground">What you get:</h4>
         </div>
 
         <ul className="space-y-2.5 flex-grow">
