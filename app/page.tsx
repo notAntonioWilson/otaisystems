@@ -372,6 +372,10 @@ export default function Home() {
                 <p>I understand both sides: how to grow a home service business and how to automate it. My philosophy is simple: <span className="text-white font-semibold">the easiest way to make money is to make the other person money first.</span> Your growth is the only metric I care about.</p>
                 <p>Honest when it is uncomfortable. Direct about what will and will not work. I do not build systems to impress. I build them to perform.</p>
               </div>
+              <div className="mt-6 grid grid-cols-2 gap-3 max-w-sm">
+                <div className="glass-card rounded-xl px-4 py-3"><p className="text-2xl font-bold gradient-text">4+ yrs</p><p className="text-xs text-muted-foreground">In marketing</p></div>
+                <div className="glass-card rounded-xl px-4 py-3"><p className="text-2xl font-bold gradient-text">2+ yrs</p><p className="text-xs text-muted-foreground">Building AI</p></div>
+              </div>
               <div className="mt-6 flex flex-col sm:flex-row gap-3">
                 <BookBtn label="Talk to Antonio →" />
                 <Link href="/about" className="px-6 py-3 rounded-lg border border-primary/30 text-sm font-semibold text-white hover:border-primary/60 hover:bg-primary/5 transition-all inline-flex items-center justify-center gap-2">More about Antonio <ArrowRight className="w-4 h-4" /></Link>

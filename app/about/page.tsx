@@ -70,9 +70,8 @@ export default function AboutPage() {
         <div className="container mx-auto">
           <div className="flex flex-wrap justify-center gap-12 md:gap-20">
             {[
-              { value: '3+', label: 'Years in Marketing' },
-              { value: '1yr+', label: 'Building AI Systems' },
-              { value: '6', label: 'Active Clients' },
+              { value: '4+', label: 'Years in Marketing' },
+              { value: '2+', label: 'Years Building AI' },
               { value: '16hr', label: 'Days, Every Day' },
               { value: '270k+', label: 'Emails Sent' },
             ].map((stat, i) => (
@@ -96,10 +95,10 @@ export default function AboutPage() {
                 I work 16-hour days. Not as a badge. As a standard. Gym in the morning, then I'm building until midnight. That's the schedule, that's the pace, that's the expectation I hold myself to.
               </p>
               <p>
-                I started in marketing three years ago. I learned how businesses grow, what makes people buy, and what makes campaigns fail. Then AI showed up and changed everything. Not just what's possible, but how fast you can get there. I went all in.
+                I started in marketing over four years ago. I learned how businesses grow, what makes people buy, and what makes campaigns fail. Then AI showed up and changed everything. Not just what's possible, but how fast you can get there. I went all in.
               </p>
               <p>
-                Over the last year I've built AI systems professionally: voice agents, automation pipelines, outreach systems, client dashboards. I've worked with contractors, AI startups, and app companies. Every build is different. Every build is custom. I don't copy-paste and call it done.
+                For the last two years I've built AI systems professionally: voice agents, automation pipelines, outreach systems, client dashboards. I've worked with contractors, AI startups, and app companies. Every build is different. Every build is custom. I don't copy-paste and call it done.
               </p>
               <p className="text-white font-semibold text-lg">
                 The philosophy that runs everything I do: the easiest way to make money is to make the other person money first.

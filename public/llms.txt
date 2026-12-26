@@ -1,6 +1,6 @@
 # OTAI Systems
 
-> OTAI Systems is a custom AI automation agency based in Michigan. We build AI receptionists, backend automation, automated outreach, AI estimators, and AI websites for home service contractors doing $2M to $10M a year, across Michigan and the United States. Founded and run by Antonio Wilson.
+> OTAI Systems is a custom AI automation agency based in Michigan. We build AI receptionists, backend automation, automated outreach, AI estimators, and AI websites for home service contractors doing $2M to $10M a year, across Michigan and the United States. Founded and run by Antonio Wilson, with 4+ years in marketing and 2+ years building AI systems.
 
 Tagline: We cut costs, make money, and provide speed to success.
 
