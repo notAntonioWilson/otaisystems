@@ -70,11 +70,42 @@ function Block({ block }: { block: BlogBlock }) {
           ))}
         </div>
       );
+    case 'pull':
+      return (
+        <blockquote className="my-10 border-l-4 border-primary pl-6 py-2">
+          <p className="text-2xl md:text-3xl font-bold text-white leading-[1.3]">{block.text}</p>
+        </blockquote>
+      );
+    case 'table':
+      return (
+        <div className="my-8 overflow-x-auto rounded-2xl border border-primary/20">
+          <table className="w-full text-left text-sm md:text-base">
+            <caption className="sr-only">{block.caption}</caption>
+            <thead className="bg-primary/10">
+              <tr>{block.head.map((h) => <th key={h} scope="col" className="px-4 py-3 font-semibold text-white">{h}</th>)}</tr>
+            </thead>
+            <tbody>
+              {block.rows.map((r) => (
+                <tr key={r[0]} className="border-t border-white/10">
+                  <th scope="row" className="px-4 py-3 font-semibold text-white align-top whitespace-nowrap">{r[0]}</th>
+                  {r.slice(1).map((c, j) => <td key={j} className="px-4 py-3 text-muted-foreground leading-[1.7]">{c}</td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+    case 'cta':
+      return (
+        <div className="my-10 flex justify-center">
+          <Link href={block.href} className="px-8 py-4 rounded-lg bg-primary text-white font-semibold hover:bg-primary/90 hover:glow-accent-sm transition-all">{block.label} →</Link>
+        </div>
+      );
     case 'img':
       return (
         <figure className="my-10 flex justify-center">
-          <div className="w-full max-w-sm">
-            <Image src={block.src} alt={block.alt} width={block.width} height={block.height} sizes="(max-width: 640px) 100vw, 384px" className="rounded-2xl border border-primary/20 w-full h-auto" />
+          <div className={block.width > block.height ? 'w-full' : 'w-full max-w-sm'}>
+            <Image src={block.src} alt={block.alt} width={block.width} height={block.height} sizes={block.width > block.height ? '(max-width: 768px) 100vw, 768px' : '(max-width: 640px) 100vw, 384px'} className="rounded-2xl border border-primary/20 w-full h-auto" />
             {block.caption && <figcaption className="text-sm text-muted-foreground text-center mt-3">{block.caption}</figcaption>}
           </div>
         </figure>
@@ -94,7 +125,9 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     image: `${SITE_URL}${post.cover.src}`,
     datePublished: post.date,
     dateModified: post.updated,
-    author: { '@type': 'Person', name: post.author, url: `${SITE_URL}/about` },
+    author: { '@type': 'Person', name: post.author, url: `${SITE_URL}/about`, ...(post.authorTitle ? { jobTitle: post.authorTitle } : {}) },
+    ...(post.tag ? { articleSection: post.tag } : {}),
+    about: post.keywords.slice(0, 6).map((k) => ({ '@type': 'Thing', name: k })),
     publisher: { '@type': 'Organization', name: 'OTAI Systems', logo: { '@type': 'ImageObject', url: `${SITE_URL}/images/logo.png` } },
     mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
     keywords: post.keywords.join(', '),
@@ -112,17 +145,24 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
               <ArrowLeft className="w-4 h-4" /> All posts
             </Link>
             <h1 className="text-3xl md:text-5xl font-bold text-white mb-5 leading-[1.15]">{post.title}</h1>
+            {post.tag && <span className="inline-block mb-4 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-widest text-primary">{post.tag}</span>}
             <p className="text-sm text-muted-foreground">
-              By <Link href="/about" className="text-white hover:text-primary">{post.author}</Link> · {formatDate(post.date)} · {post.readMinutes} min read
+              By <Link href="/about" className="text-white hover:text-primary">{post.author}</Link>{post.authorTitle ? `, ${post.authorTitle}` : ''} · {formatDate(post.date)} · {post.readMinutes} min read
             </p>
           </div>
         </header>
 
         <div className="px-6 lg:px-8">
           <div className="container mx-auto max-w-4xl">
-            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-primary/20 glow-accent-sm">
-              <Image src={post.cover.src} alt={post.cover.alt} fill priority sizes="(max-width: 1024px) 100vw, 896px" className="object-cover" />
-            </div>
+            {post.cover.height > post.cover.width ? (
+              <div className="mx-auto w-full max-w-md rounded-2xl overflow-hidden border border-primary/20 glow-accent-sm">
+                <Image src={post.cover.src} alt={post.cover.alt} width={post.cover.width} height={post.cover.height} priority sizes="(max-width: 640px) 100vw, 448px" className="w-full h-auto" />
+              </div>
+            ) : (
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-primary/20 glow-accent-sm">
+                <Image src={post.cover.src} alt={post.cover.alt} fill priority sizes="(max-width: 1024px) 100vw, 896px" className="object-cover" />
+              </div>
+            )}
           </div>
         </div>
 
@@ -132,6 +172,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
               <Block key={i} block={block} />
             ))}
 
+            {!post.body.some((b) => b.type === 'cta') && (
             <div className="my-12 rounded-2xl border border-primary/30 bg-card/50 p-8 text-center glow-accent-sm">
               <h2 className="text-2xl font-bold text-white mb-3">Want this built for your business?</h2>
               <p className="text-muted-foreground mb-6">We will map out exactly which agents and systems to build first.</p>
@@ -144,6 +185,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 </Link>
               </div>
             </div>
+            )}
 
           </div>
         </div>

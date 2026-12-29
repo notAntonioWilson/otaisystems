@@ -7,7 +7,10 @@ export type BlogBlock =
   | { type: 'ul'; items: string[] }
   | ({ type: 'img' } & BlogImage)
   | { type: 'gallery'; images: BlogImage[] }
-  | { type: 'callout'; text: string };
+  | { type: 'callout'; text: string }
+  | { type: 'pull'; text: string }
+  | { type: 'table'; caption: string; head: string[]; rows: string[][] }
+  | { type: 'cta'; label: string; href: string };
 
 export type BlogPost = {
   slug: string;
@@ -18,6 +21,8 @@ export type BlogPost = {
   date: string;
   updated: string;
   author: string;
+  authorTitle?: string;
+  tag?: string;
   cover: { src: string; alt: string; width: number; height: number };
   keywords: string[];
   readMinutes: number;
@@ -27,6 +32,101 @@ export type BlogPost = {
 const portrait = (file: string, alt: string): BlogImage => ({ src: `/images/blog/${file}`, alt, width: 960, height: 1280 });
 
 export const posts: BlogPost[] = [
+  {
+    slug: 'first-ai-implementation',
+    title: 'The first AI implementation',
+    seoTitle: 'The First AI Implementation for Your Business: AI-Built Website, SEO, Lead Forms and a CRM',
+    description:
+      "The first AI implementation for a small business isn't a chatbot. It's an AI-built website with Claude, GitHub, Vercel and Supabase, AI SEO with SEO, AEO and GEO, a lead capture form, automated lead follow-up and an Airtable CRM for home service businesses in Michigan.",
+    excerpt:
+      'Everyone thinks AI means chatbots and voice agents. The first AI implementation I recommend is the one most owners never consider: a website built by AI, ranked with AI, and wired to capture, answer and log every lead.',
+    date: '2026-12-28',
+    updated: '2026-12-28',
+    author: 'Antonio Wilson',
+    authorTitle: 'Founder, OTAI Systems',
+    tag: 'AI for business',
+    cover: { src: '/images/blog/first-ai-implementation/quote-request-cover.webp', alt: 'A $10-25k built-ins quote request captured by an AI-built website for Next Level Carpentry', width: 960, height: 1280 },
+    keywords: [
+      'AI implementation',
+      'AI for small business',
+      'AI-built website',
+      'AI SEO',
+      'SEO, AEO and GEO',
+      'long-tail keywords',
+      'lead capture form',
+      'automated lead follow-up',
+      'CRM for small business',
+      'Airtable CRM',
+      'home service business',
+      'Michigan',
+    ],
+    readMinutes: 8,
+    body: [
+      { type: 'p', text: 'When most owners hear "AI for small business," they picture chatbots, voice agents and robots answering the phone.' },
+      { type: 'p', text: 'The first AI implementation I recommend is something most people don\'t even consider: your website. Not just having one. Having it built by AI, ranked with AI, and set up to capture, answer and log every lead that comes through it.' },
+      { type: 'p', text: "Here's how I set it up, step by step, and why it comes before everything else." },
+      { type: 'img', src: '/images/blog/first-ai-implementation/antonio-planning-patio.webp', alt: 'Antonio Wilson planning an AI implementation for a small business website', width: 960, height: 1280 },
+
+      { type: 'h2', text: 'Have AI build your website' },
+      { type: 'p', text: 'Start with the site itself. I connect Claude, Supabase and Vercel so every change runs through one place.' },
+      { type: 'p', text: "You hand Claude your changes, your images, your new services, everything. Claude converts the images for high quality and high performance on the website, writes the change into the site's files, puts those files into GitHub and launches it on Vercel. Now you have your site set up." },
+      { type: 'p', text: "That changes how you think about a website. An update isn't a project you schedule with a developer anymore. It's a message. New photos from a job, a new service, a new town you're serving: it goes in the same day." },
+      { type: 'img', src: '/images/blog/first-ai-implementation/nlc-website.webp', alt: 'Next Level Carpentry AI-built website with a three-step lead capture form', caption: "Next Level Carpentry's site, with the quote form right on the homepage", width: 1280, height: 683 },
+
+      { type: 'h2', text: 'How the stack fits together' },
+      { type: 'p', text: 'Four tools, each with one job:' },
+      { type: 'table', caption: 'The AI website stack: Claude, GitHub, Vercel and Supabase', head: ['Tool', 'What it does'], rows: [
+        ['Claude', 'Builds the pages, writes the code, optimizes every image and applies the SEO.'],
+        ['GitHub', "Stores every version of your site's files, so nothing is ever lost and any change can be rolled back."],
+        ['Vercel', 'Launches the site and pushes every update live.'],
+        ['Supabase', 'The database behind the site, for forms, leads and anything you want to keep.'],
+      ] },
+      { type: 'p', text: "Once they're connected, the whole loop runs from a conversation with Claude: change, file, GitHub, live." },
+      { type: 'img', src: '/images/blog/first-ai-implementation/github.webp', alt: "GitHub, where an AI-built website's files are stored before Vercel launches them", width: 1000, height: 560 },
+
+      { type: 'h2', text: 'Let AI handle your SEO, AEO and GEO' },
+      { type: 'p', text: "A website nobody finds doesn't do anything. So the next step is using AI to pull the most powerful keywords and long-tail keywords for your business, and to put proper SEO, AEO and GEO into every page." },
+      { type: 'ul', items: [
+        'SEO (search engine optimization): ranking in Google when people search for your service and your town.',
+        'AEO (answer engine optimization): structuring your pages so search engines can pull your answers straight into results.',
+        "GEO (generative engine optimization): making your site clear enough that AI tools like ChatGPT, Claude and Google's AI answers understand it and mention you.",
+      ] },
+      { type: 'p', text: 'Claude pulls the keywords and applies them where they count: page titles, headings, descriptions, image text and the structured data search engines read. Long-tail keywords matter most for a local business. "Built-ins in Rockford, Michigan" has fewer searches than "carpenter," but the person searching it is ready to hire.' },
+      { type: 'p', text: "Once that's in place, you're gaining traffic to your business organically. No ad spend keeping it alive." },
+      { type: 'img', src: '/images/blog/first-ai-implementation/joshua-kitchen-walkthrough.webp', alt: 'Joshua Fairchild of Next Level Carpentry showing finished kitchen cabinets', caption: 'Joshua Fairchild of Next Level Carpentry. His site targets the services and towns his customers actually search for.', width: 960, height: 1280 },
+
+      { type: 'h2', text: 'Keep it fed: one or two blog posts a week' },
+      { type: 'p', text: "Yes, there's some work you have to do consistently over the months. It's not as heavy as social media, but it's still periodic: once or twice a week, you post and update blogs on your site." },
+      { type: 'p', text: 'Every post adds more keywords to your site and gives Google another reason to rank you higher. With AI, a post is a voice note and some photos, not a day at the computer. The post you\'re reading right now was built exactly that way.' },
+      { type: 'pull', text: 'A website without new content is a business card. A website you keep feeding is a lead machine.' },
+
+      { type: 'h2', text: 'Put a form in place to capture every visitor' },
+      { type: 'p', text: 'Now the traffic is coming. You need a form in place to collect people\'s information, or that traffic just leaves.' },
+      { type: 'p', text: "Keep it simple up front: name, email and phone first, then the details. Next Level Carpentry's form does it in three short steps, so a homeowner is never staring at a wall of questions." },
+
+      { type: 'h2', text: 'Automate the response instantly' },
+      { type: 'p', text: 'Once the form is set in place, it needs to be automated so every person gets an instant response: "Hey, we got your information. We will be in touch with you within the next 24 to 48 hours."' },
+      { type: 'p', text: "That one email tells the lead they weren't ignored, sets the expectation and buys you time. At the same moment, the owner gets an alert with everything the lead submitted, so nobody has to dig for it." },
+      { type: 'img', src: '/images/blog/first-ai-implementation/quote-request-alert.webp', alt: 'Automated lead follow-up alert for a $2-5k finish carpentry quote request', caption: "The owner's alert for a $2-5k finish carpentry request. Personal info is blacked out.", width: 1280, height: 1139 },
+
+      { type: 'h2', text: 'Log every lead in a CRM first' },
+      { type: 'p', text: "We want to prepare for the future, so the CRM gets set up too. Software like Airtable, where the form's information goes into the CRM right before we even email these people." },
+      { type: 'p', text: "That way, you have everything logged. If 10 people come through and five close, you still have five other people you could close down the line. Without a CRM, those five are gone the day you stop thinking about them." },
+      { type: 'img', src: '/images/blog/first-ai-implementation/form-to-crm-workflow.webp', alt: 'Lead capture automation logging form submissions in an Airtable CRM before sending emails', caption: 'Every submission is logged in Airtable first, then the emails go out. Quotes and job applications each get their own route.', width: 1280, height: 736 },
+
+      { type: 'h2', text: 'Why this is the first thing I ask about' },
+      { type: 'p', text: 'When I talk to an owner about AI, the first thing I ask is:' },
+      { type: 'ul', items: ['Do we have a proper site set up?', 'Is the form set up in place?', 'Do we have a CRM?', 'Is SEO pushing?'] },
+      { type: 'p', text: "If not, we're missing the foundation of the business and of the marketing. That's part of what our AI systems do. Yes, we work on saving you time and building backend systems, but it's also about one question: how can we improve your cash flow?" },
+      { type: 'p', text: 'This gets set in place first because it benefits you over time and the benefits grow. The first month, you may only get two people. The next month, four. Then six. Then eight. Every month it builds on the last.' },
+
+      { type: 'h2', text: "You're building a list for everything that comes next" },
+      { type: 'p', text: "While that happens, you're collecting data from every person who goes on your site and submits their information. You're building a list of leads." },
+      { type: 'p', text: 'So in the future, if you want to set up a newsletter, or something more advanced like AI going out and working leads through the sales process, everything is already set in place. The leads are logged, the history is there and the system is ready to plug into.' },
+      { type: 'p', text: "That's why it's the number one thing you need to implement with AI. If you're a home service business in Michigan and you want this set up, book a call with me. I'll show you what's missing and what to build first." },
+      { type: 'cta', label: 'Book a call with Antonio', href: '/#book' },
+    ],
+  },
   {
     slug: 'ai-agents-vs-automation-vs-llms',
     title: 'AI Agents vs. Automation vs. LLMs: What Your Business Actually Needs',
