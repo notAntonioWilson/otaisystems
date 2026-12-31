@@ -33,6 +33,85 @@ const portrait = (file: string, alt: string): BlogImage => ({ src: `/images/blog
 
 export const posts: BlogPost[] = [
   {
+    slug: 'ai-agents-vs-ai-infrastructure',
+    title: 'AI agents or AI infrastructure: which one your business needs right now',
+    seoTitle: 'AI Agents vs AI Infrastructure: Which Is Better for Your Business?',
+    description:
+      'AI agents or AI infrastructure? Use the 25 employee rule to decide. Small businesses and home service companies under 25 employees get the highest AI ROI from agents first. Over 25, build the AI infrastructure: connected systems and one company app.',
+    excerpt:
+      'Every business implementing AI is doing one of two things: adding AI agents here and there, or building a full AI infrastructure. Here is which one gives you the highest ROI right now, and the simple rule I use to decide.',
+    date: '2026-12-31',
+    updated: '2026-12-31',
+    author: 'Antonio Wilson',
+    authorTitle: 'Founder, OTAI Systems',
+    tag: 'AI for business',
+    cover: { src: '/images/blog/ai-agents-vs-ai-infrastructure/cover-antonio.webp', alt: 'Antonio Wilson, founder of OTAI Systems, planning AI agents and AI infrastructure for a client', width: 960, height: 1280 },
+    keywords: [
+      'AI agents vs AI infrastructure',
+      'AI agents for small business',
+      'AI infrastructure for business',
+      'AI implementation strategy',
+      'AI ROI for small business',
+      'when to build AI infrastructure',
+      'custom company app',
+      'AI dashboard for business',
+      'AI automation for home service businesses',
+      'scalable AI systems',
+      'AI automation agency Michigan',
+      'home service business',
+    ],
+    readMinutes: 6,
+    body: [
+      { type: 'p', text: 'Every business implementing AI right now is doing one of two things. They are either putting AI agents in place here and there, or they are building an AI infrastructure.' },
+      { type: 'p', text: 'So which one is better? The honest answer: in the long haul, the infrastructure wins. But if your company is under 25 employees, infrastructure is not the highest ROI move for you right now. AI agents are.' },
+      { type: 'p', text: 'Here is how to tell the difference, and the simple rule I use to decide which one a business should build first.' },
+
+      { type: 'h2', text: 'What an AI agent is' },
+      { type: 'p', text: 'An AI agent is one system built to own one job from start to finish. It answers calls, follows up with leads, qualifies applicants or sends outreach, every time, without someone babysitting it.' },
+      { type: 'p', text: 'Agents get set in place one at a time, wherever the business is losing the most time or money. That is why they pay off fast. You fix the biggest leak first and feel it that month.' },
+      { type: 'img', src: '/images/blog/ai-agents-vs-ai-infrastructure/hiring-agent-workflow.webp', alt: 'AI agent for small business that screens job applicants, scores answers with Claude and books interviews automatically', caption: 'A hiring agent: it filters applicants, scores their answers with AI, sends the owner a review email and books the interview.', width: 1280, height: 458 },
+
+      { type: 'h2', text: 'What AI infrastructure is' },
+      { type: 'p', text: 'AI infrastructure is the whole operation connected. A stack of systems and software, tied together into your own company app, where everyone logs in and handles their side of the business: sales, operations, the office, the field.' },
+      { type: 'p', text: 'Instead of separate agents doing separate jobs, every system shares the same data, the same dashboard and the same source of truth. Leads, jobs, payments, hiring and reporting all live in one place.' },
+      { type: 'img', src: '/images/blog/ai-agents-vs-ai-infrastructure/ai-infrastructure-stack.webp', alt: 'AI infrastructure for business built on Supabase, Claude, n8n, Instantly and Stripe', caption: 'The kind of stack behind a company app: database, AI, workflows, outreach and payments, all connected.', width: 1280, height: 427 },
+
+      { type: 'h2', text: 'The 25 employee rule' },
+      { type: 'p', text: 'Deciding between AI agents and AI infrastructure usually comes down to one question: how many employees do you have? It works a lot like deciding when to hire.' },
+      { type: 'table', caption: 'AI agents vs AI infrastructure by company size', head: ['Company size', 'Build first', 'Why'], rows: [
+        ['Under 25 employees', 'AI agents', 'Fastest ROI. Each agent fills a seat or plugs a leak, and you see the results right away.'],
+        ['25 employees or more', 'AI infrastructure', 'Enough people and moving parts that one connected company app saves more than any single agent can.'],
+      ] },
+      { type: 'p', text: 'At around 25 employees, infrastructure beats agents. Below that, you do not have enough people logging in to justify a full company app yet, and every dollar works harder inside a focused agent.' },
+
+      { type: 'h2', text: 'Under 25 employees: get AI agents in place' },
+      { type: 'p', text: 'For most small businesses and home service companies, AI agents are where the money is. Start with the seat costing you the most: missed calls, slow follow up, outreach nobody has time for, applicants nobody has time to screen.' },
+      { type: 'img', src: '/images/blog/ai-agents-vs-ai-infrastructure/outreach-agent-v1.webp', alt: 'n8n AI outreach agent that pulls leads, finds company domains, verifies emails and writes icebreakers', caption: 'Outreach agent, version one: pull leads, find the domain, verify the email, write the icebreaker.', width: 1280, height: 692 },
+      { type: 'img', src: '/images/blog/ai-agents-vs-ai-infrastructure/outreach-agent-v2.webp', alt: 'Upgraded n8n outreach agent that checks each lead and sends it down the right path before adding it to Instantly', caption: 'Version two: every lead gets checked and sent down the right path before it hits the campaign.', width: 1280, height: 383 },
+      { type: 'p', text: 'Both of those are outreach agents. Each one does a single job: pull leads, verify them, personalize the email and load the campaign. No company app required.' },
+
+      { type: 'h2', text: 'Over 25 employees: build the AI infrastructure' },
+      { type: 'p', text: 'Once you have a team, the problem changes. It is no longer one leak. It is ten departments, a dozen tools and information living in five places. That is when infrastructure pays for itself: one system, one dashboard, every person working from the same data.' },
+      { type: 'img', src: '/images/blog/ai-agents-vs-ai-infrastructure/document-processing-system.webp', alt: 'Connected AI system that processes documents with AI, files them in Google Drive and syncs every record across the business', caption: 'Bigger systems start to look like this: many processes connected, sharing data instead of working alone.', width: 1280, height: 733 },
+      { type: 'p', text: 'Yes, the infrastructure costs more up front. But in the end it lands about the same as setting a bunch of agents in place one by one, and both get the job done. The difference is timing: what your business can use today.' },
+
+      { type: 'h2', text: 'Build agents that connect later' },
+      { type: 'p', text: 'Here is what most people miss. Whoever builds your AI agents should be building them to connect, even if you never asked for it.' },
+      { type: 'p', text: 'That is how we build at OTAI. The agents are set up to operate now, but every one is built so it can easily tie into other agents, plug into a dashboard and become part of the infrastructure when you are ready for it. You are not paying to rebuild later. You are stacking.' },
+      { type: 'pull', text: 'Your AI partner should be building for where your company is going, not just where it is today.' },
+      { type: 'img', src: '/images/blog/ai-agents-vs-ai-infrastructure/connected-ai-infrastructure.webp', alt: 'Scalable AI systems where single AI agents connect into one AI infrastructure', width: 1280, height: 606 },
+
+      { type: 'h2', text: 'So, where are you at?' },
+      { type: 'p', text: 'Decide which side you are on:' },
+      { type: 'ul', items: [
+        'Under 25 employees: get AI agents in place. Fix the biggest leak first and stack from there.',
+        '25 employees or more: get the AI infrastructure in place. Connect everything into one company app.',
+      ] },
+      { type: 'p', text: "Either way, both work. It just comes down to where you are in your business right now. If you're running a home service business in Michigan and want to know which one fits, book a call with me. I'll tell you exactly where to start." },
+      { type: 'cta', label: 'Book a call with Antonio', href: '/#book' },
+    ],
+  },
+  {
     slug: 'first-ai-implementation',
     title: 'The first AI implementation',
     seoTitle: 'The First AI Implementation for Your Business: AI-Built Website, SEO, Lead Forms and a CRM',

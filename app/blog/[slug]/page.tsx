@@ -87,7 +87,7 @@ function Block({ block }: { block: BlogBlock }) {
             <tbody>
               {block.rows.map((r) => (
                 <tr key={r[0]} className="border-t border-white/10">
-                  <th scope="row" className="px-4 py-3 font-semibold text-white align-top whitespace-nowrap">{r[0]}</th>
+                  <th scope="row" className="px-4 py-3 font-semibold text-white align-top sm:whitespace-nowrap">{r[0]}</th>
                   {r.slice(1).map((c, j) => <td key={j} className="px-4 py-3 text-muted-foreground leading-[1.7]">{c}</td>)}
                 </tr>
               ))}
